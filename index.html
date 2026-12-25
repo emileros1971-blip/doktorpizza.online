@@ -12,7 +12,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="facebook-domain-verification" content="12tu76g4fcx50irfd56j6g36a2joh0" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Doktor Pizza — Pizza je terapija | Brza dostava</title>
-<meta name="description" content="Doktor Pizza — pizza je terapija. Brza dostava, preuzimanje na šalteru, hrana za ceo dan. Bratstva i Jedinstva 28.a. Poruči: 066 660 80 60." />
+<meta name="description" content="Doktor Pizza — pizza je terapija. Brza dostava, preuzimanje na šalteru, hrana za ceo dan. Bratstva i Jedinstva 28. Poruči: 066 660 80 60." />
 <meta property="og:title" content="Doktor Pizza — Pizza je terapija" />
 <meta property="og:description" content="Brza dostava i sveže pripremljena hrana za ceo dan. Terapija stiže na adresu." />
 <meta property="og:image" content="storefront.png" />
@@ -188,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ HERO ============ -->
 <section class="relative">
   <div class="absolute inset-0">
-    <img src="storefront.png" alt="Doktor Pizza objekat — Bratstva i Jedinstva 28.a" class="h-full w-full object-cover object-center" />
+    <img src="storefront.png" alt="Doktor Pizza objekat — Bratstva i Jedinstva 28" class="h-full w-full object-cover object-center" />
     <div class="absolute inset-0" style="background:linear-gradient(to bottom,rgba(21,16,15,.4),rgba(21,16,15,.6),var(--background));"></div>
     <div class="absolute inset-0" style="background:linear-gradient(to right,rgba(21,16,15,.85),rgba(21,16,15,.3),transparent);"></div>
   </div>
@@ -404,7 +404,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="card-edge rounded-2xl p-6">
         <svg class="ico blood-text" style="font-size:1.75rem"><use href="#i-map"/></svg>
         <p class="mt-4 uppercase text-xs tracking-widest text-[color:var(--muted-foreground)]">Adresa</p>
-        <p class="mt-1 font-display text-2xl">Bratstva i Jedinstva 28.a</p>
+        <p class="mt-1 font-display text-2xl">Bratstva i Jedinstva 28</p>
       </div>
       <div class="card-edge rounded-2xl p-6">
         <svg class="ico neon-text" style="font-size:1.75rem"><use href="#i-phone"/></svg>
@@ -443,7 +443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="text-sm space-y-1">
       <p class="uppercase text-xs tracking-[0.25em] text-[color:var(--muted-foreground)] mb-2">Kontakt</p>
-      <p>Bratstva i Jedinstva 28.a</p>
+      <p>Bratstva i Jedinstva 28</p>
       <a href="tel:+381666608060" class="block">066 660 80 60</a>
     </div>
     <div class="text-sm space-y-2">
@@ -456,7 +456,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="mt-10 max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-[color:var(--muted-foreground)] border-t border-border pt-6">
     <p>© <span id="year"></span> Doktor Pizza — Pizza je terapija.</p>
-    <p>Bratstva i Jedinstva 28.a · 066 660 80 60</p>
+    <p>Bratstva i Jedinstva 28 · 066 660 80 60</p>
   </div>
   <div class="mt-5 text-center text-xs text-[color:var(--muted-foreground)]">
     Izrada sajta: <a href="https://websajtizrada.online/" target="_blank" rel="noopener noreferrer" class="hover:text-[color:var(--neon)]">websajtizrada.online</a>
@@ -496,162 +496,188 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   // Products use either { price: NNN } for single price or { prices: [{label, price}, ...] } for multi-size.
   const PRODUCTS = {
     'dorucak': [
-      { name: 'Šunka',        desc: 'Jaja po izboru, šunka, feta sir, ajvar, lepinja.',     price: 380 },
-      { name: 'Pečenica',     desc: 'Jaja po izboru, pečenica, feta sir, ajvar, lepinja.',  price: 420 },
-      { name: 'Pančeta',      desc: 'Jaja po izboru, pančeta, feta sir, ajvar, lepinja.',   price: 440 },
-      { name: 'Pršuta',       desc: 'Jaja po izboru, pršuta, feta sir, ajvar, lepinja.',    price: 480 },
-      { name: 'Prženice (3 kom.)', desc: 'Feta sir, ajvar.',                                price: 400 },
+      { name: 'Šunka / pileća prsa',        desc: '3 jaja po izboru, šunka / pileća prsa, feta sir, ajvar, lepinja.',     price: 420 },
+      { name: 'Pečenica',     desc: '3 jaja po izboru, pečenica, feta sir, ajvar, lepinja.',  price: 460 },
+      { name: 'Pančeta',      desc: '3 jaja po izboru, pančeta, feta sir, ajvar, lepinja.',   price: 480 },
+      { name: 'Pršuta',       desc: '3 jaja po izboru, pršuta, feta sir, ajvar, lepinja.',    price: 520 },
+      { name: 'Prženice (4 kom.)', desc: 'Feta sir, ajvar.',                                price: 440 },
     ],
     'tortilje': [
-      { name: 'Šunka',            desc: 'Šunka, kačkavalj, pavlaka, pomfrit.',                  price: 500 },
-      { name: 'Pečenica',         desc: 'Pečenica, kačkavalj, pavlaka, pomfrit.',               price: 550 },
-      { name: 'Pršuta',           desc: 'Pršuta, kačkavalj, pavlaka, pomfrit.',                 price: 650 },
-      { name: 'Hrskava piletina', desc: 'Hrskava piletina, kačkavalj, tartar sos, pomfrit.',    price: 550 },
+      { name: 'Šunka / pileća prsa',            desc: 'Šunka / pileća prsa, kačkavalj, pavlaka, pomfrit.',                  price: 550 },
+      { name: 'Pečenica',         desc: 'Pečenica, kačkavalj, pavlaka, pomfrit.',               price: 600 },
+      { name: 'Pršuta',           desc: 'Pršuta, kačkavalj, pavlaka, pomfrit.',                 price: 700 },
+      { name: 'Hrskava piletina', desc: 'Hrskava piletina, kačkavalj, tartar sos, pomfrit.',    price: 600 },
     ],
     'obroci': [
-      { name: 'Pohovana palačinka Šunka',     desc: 'Šunka, kačkavalj, tartar sos, pomfrit.',           price: 500 },
-      { name: 'Pohovana palačinka Pečenica',  desc: 'Pečenica, kačkavalj, tartar sos, pomfrit.',        price: 550 },
-      { name: 'Pohovani kačkavalj',           desc: '2 kom., tartar sos, lepinja, pomfrit.',            price: 600 },
-      { name: 'Hrskava piletina (pola porcije)', desc: '4 štapića, tartar sos, pomfrit, lepinja.',      price: 400 },
-      { name: 'Hrskava piletina (cela porcija)', desc: '8 štapića, tartar sos, pomfrit, lepinja.',      price: 750 },
+      { name: 'Pohovana palačinka Šunka',     desc: 'Šunka, kačkavalj, tartar sos, pomfrit.',           price: 550 },
+      { name: 'Pohovana palačinka Pečenica',  desc: 'Pečenica, kačkavalj, tartar sos, pomfrit.',        price: 600 },
+      { name: 'Pohovani kačkavalj',           desc: '2 kom., tartar sos, lepinja, pomfrit.',            price: 650 },
+      { name: 'Hrskava piletina (pola porcije)', desc: '4 štapića, tartar sos, pomfrit, lepinja.',      price: 450 },
+      { name: 'Hrskava piletina (cela porcija)', desc: '8 štapića, tartar sos, pomfrit, lepinja.',      price: 820 },
       { name: 'Crunch batačići (pola porcije)',  desc: '5 kom., BBQ sos, pomfrit, lepinja.',            price: 500 },
       { name: 'Crunch batačići (cela porcija)',  desc: '10 kom., BBQ sos, pomfrit, lepinja.',           price: 950 },
     ],
     'rizoto': [
-      { name: 'Rižoto sa piletinom', desc: 'Pileći file, pečurke, pirinač, neutralna pavlaka.', price: 700 },
-      { name: 'Vege rižoto',         desc: 'Pelat, pečurke, paprika, kukuruz, luk, pirinač.',   price: 700 },
-      { name: 'Frutti di Mare',      desc: 'Pelat, morski plodovi, pirinač.',                   price: 750 },
+      { name: 'Rižoto sa piletinom', desc: 'Pileći file, pečurke, pirinač, neutralna pavlaka.', price: 760 },
+      { name: 'Vege rižoto',         desc: 'Pelat, pečurke, paprika, kukuruz, luk, pirinač.',   price: 760 },
+      { name: 'Frutti di Mare',      desc: 'Pelat, morski plodovi, pirinač.',                   price: 900 },
     ],
     'paste': [
       { name: 'Frutti di Mare',   desc: 'Pelat, morski plodovi.',
-        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:750}] },
+        prices: [{label:'Pola porcije', price:500},{label:'Cela porcija', price:950}] },
       { name: 'Carbonara',        desc: 'Pančeta, žumance, neutralna pavlaka, parmezan.',
-        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:750}] },
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
       { name: 'Bolognese',        desc: 'Bolonjeze sos, parmezan.',
-        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:750}] },
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
       { name: 'Pasta sa piletinom', desc: 'Pileći file, pečurke, neutralna pavlaka.',
-        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:750}] },
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
+      { name: 'Pasta sa piletinom specijal', desc: 'Pileći file, kačkavalj, mozarela, pelat – neutralna pavlaka, parmezan.',
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
       { name: 'Quattro Formaggi', desc: 'Kačkavalj, gorgonzola, dimljeni kačkavalj, parmezan.',
-        prices: [{label:'Pola porcije', price:480},{label:'Cela porcija', price:780}] },
+        prices: [{label:'Pola porcije', price:480},{label:'Cela porcija', price:850}] },
       { name: 'Amatriciana',      desc: 'Pančeta, crni luk, pelat, parmezan, tucana paprika.',
-        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:750}] },
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
+      { name: 'Pasta sa tunom', desc: 'Pelat, tuna, kukuruz, luk.',
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
+      { name: 'Vege pasta', desc: 'Pelat, pečurke, paprika, kukuruz, luk.',
+        prices: [{label:'Pola porcije', price:450},{label:'Cela porcija', price:830}] },
     ],
     'pice': [
       { name: 'Margarita',  desc: 'Pelat, kačkavalj, origano, masline.',
-        prices: [{label:'24 cm', price:300},{label:'32 cm', price:600},{label:'42 cm', price:900}] },
-      { name: 'Vezuvio',    desc: 'Pelat, kačkavalj, šunka, masline, origano.',
-        prices: [{label:'24 cm', price:320},{label:'32 cm', price:660},{label:'42 cm', price:960}] },
+        prices: [{label:'24 cm', price:330},{label:'32 cm', price:680},{label:'42 cm', price:1000}] },
+      { name: 'Vezuvio',    desc: 'Pelat, kačkavalj, šunka / pileća prsa, masline, origano.',
+        prices: [{label:'24 cm', price:360},{label:'32 cm', price:740},{label:'42 cm', price:1100}] },
       { name: 'Funghi',     desc: 'Pelat, kačkavalj, pečurke, origano, masline.',
-        prices: [{label:'24 cm', price:320},{label:'32 cm', price:660},{label:'42 cm', price:960}] },
+        prices: [{label:'24 cm', price:350},{label:'32 cm', price:730},{label:'42 cm', price:1100}] },
       { name: 'Pančeta',    desc: 'Pelat, kačkavalj, pančeta, pečenica, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1060}] },
-      { name: 'Capricciosa', desc: 'Pelat, kačkavalj, šunka, pečurke, origano, masline.',
-        prices: [{label:'24 cm', price:340},{label:'32 cm', price:740},{label:'42 cm', price:1040}] },
+        prices: [{label:'24 cm', price:410},{label:'32 cm', price:850},{label:'42 cm', price:1220}] },
+      { name: 'Capricciosa', desc: 'Pelat, kačkavalj, šunka / pileća prsa, pečurke, origano, masline.',
+        prices: [{label:'24 cm', price:370},{label:'32 cm', price:810},{label:'42 cm', price:1180}] },
       { name: 'Mexicana',   desc: 'Pelat, kačkavalj, kulen, paprika, čili, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1060}] },
+        prices: [{label:'24 cm', price:390},{label:'32 cm', price:840},{label:'42 cm', price:1200}] },
       { name: 'Quattro Stagione', desc: 'Pelat, kačkavalj, jaje, pečurke, šunka, kulen, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1100}] },
+        prices: [{label:'24 cm', price:400},{label:'32 cm', price:850},{label:'42 cm', price:1220}] },
+      { name: 'Quattro Stagione Specijal', desc: 'Pelat, kačkavalj, jaje, pečurke, pileća prsa, pršuta, origano, masline.',
+        prices: [{label:'24 cm', price:450},{label:'32 cm', price:900},{label:'42 cm', price:1270}] },
       { name: 'Quattro Formaggi', desc: 'Pavlaka, kačkavalj, gorgonzola, dimljeni kačkavalj, parmezan, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1100}] },
+        prices: [{label:'24 cm', price:400},{label:'32 cm', price:850},{label:'42 cm', price:1220}] },
       { name: 'Kulen',      desc: 'Pelat, kačkavalj, kulen, origano, masline.',
-        prices: [{label:'24 cm', price:340},{label:'32 cm', price:700},{label:'42 cm', price:1050}] },
+        prices: [{label:'24 cm', price:380},{label:'32 cm', price:790},{label:'42 cm', price:1200}] },
       { name: 'Laganica',   desc: 'Pelat, kačkavalj, pečenica, dimljeni kačkavalj, origano.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1100}] },
+        prices: [{label:'24 cm', price:400},{label:'32 cm', price:850},{label:'42 cm', price:1250}] },
       { name: 'Srbijana',   desc: 'Pelat, kačkavalj, pečenica, kulen, kajmak, pančeta, feferone, origano, masline.',
-        prices: [{label:'24 cm', price:400},{label:'32 cm', price:850},{label:'42 cm', price:1200}] },
+        prices: [{label:'24 cm', price:450},{label:'32 cm', price:980},{label:'42 cm', price:1350}] },
       { name: 'Tuna',       desc: 'Pelat, posni kačkavalj, tuna, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1100}] },
-      { name: 'Vegetarijana', desc: 'Pelat, posni kačkavalj, kukuruz, paprika, origano, masline.',
-        prices: [{label:'24 cm', price:360},{label:'32 cm', price:760},{label:'42 cm', price:1100}] },
+        prices: [{label:'24 cm', price:390},{label:'32 cm', price:850},{label:'42 cm', price:1200}] },
+      { name: 'Vegetarijana', desc: 'Pelat, posni kačkavalj, kukuruz, pečurke, paprika, origano, masline.',
+        prices: [{label:'24 cm', price:390},{label:'32 cm', price:850},{label:'42 cm', price:1200}] },
       { name: 'DR Specijal', desc: 'Pelat, kačkavalj, mortadela, mocarela, pistaći, rukola, čeri paradajz, origano, masline.',
-        prices: [{label:'24 cm', price:400},{label:'32 cm', price:800},{label:'42 cm', price:1200}] },
+        prices: [{label:'24 cm', price:440},{label:'32 cm', price:900},{label:'42 cm', price:1350}] },
+      { name: 'DR Terapija', desc: 'Pelat, kačkavalj, pečenica, jaje, kajmak, crveni luk, masline, origano.',
+        prices: [{label:'32 cm', price:850},{label:'42 cm', price:1250}] },
+      { name: 'Pica Pršuta', desc: 'Pelat, kačkavalj, pršuta, čeri, origano, masline.',
+        prices: [{label:'32 cm', price:900},{label:'42 cm', price:1350}] },
+      { name: 'Sremica', desc: 'Pelat, kačkavalj, pančeta, crveni luk, masline, origano.',
+        prices: [{label:'32 cm', price:850},{label:'42 cm', price:1220}] },
       { name: 'Kalcona',    desc: 'Pelat, kačkavalj, šunka, pečurke, origano, masline.',
-        prices: [{label:'24 cm', price:400},{label:'32 cm', price:700},{label:'42 cm', price:1000}] },
+        prices: [{label:'24 cm', price:450},{label:'32 cm', price:790},{label:'42 cm', price:1150}] },
     ],
     'sendvici': [
-      { name: 'Šunka',            desc: 'Šunka, kačkavalj, pavlaka.',
-        prices: [{label:'Mali', price:300},{label:'Veliki', price:380}] },
+      { name: 'Šunka / pileća prsa',            desc: 'Šunka / pileća prsa, kačkavalj, pavlaka.',
+        prices: [{label:'Mali', price:330},{label:'Veliki', price:420}] },
       { name: 'Pečenica',         desc: 'Pečenica, kačkavalj, pavlaka.',
-        prices: [{label:'Mali', price:320},{label:'Veliki', price:400}] },
+        prices: [{label:'Mali', price:350},{label:'Veliki', price:440}] },
       { name: 'Kulen',            desc: 'Kulen, kačkavalj, pavlaka.',
-        prices: [{label:'Mali', price:320},{label:'Veliki', price:400}] },
+        prices: [{label:'Mali', price:350},{label:'Veliki', price:440}] },
       { name: 'Tuna',             desc: 'Tuna, kačkavalj, luk.',
-        prices: [{label:'Mali', price:340},{label:'Veliki', price:420}] },
+        prices: [{label:'Mali', price:370},{label:'Veliki', price:460}] },
       { name: 'Pršuta',           desc: 'Pršuta, kačkavalj, pavlaka.',
-        prices: [{label:'Mali', price:380},{label:'Veliki', price:460}] },
+        prices: [{label:'Mali', price:420},{label:'Veliki', price:490}] },
       { name: 'Hrskava piletina', desc: 'Hrskava piletina, kačkavalj, tartar sos.',
-        prices: [{label:'Mali', price:360},{label:'Veliki', price:440}] },
+        prices: [{label:'Mali', price:390},{label:'Veliki', price:480}] },
       { name: 'Zlatiborski',      desc: 'Kajmak, jaje, goveđa pršuta.',
-        prices: [{label:'Mali', price:380},{label:'Veliki', price:460}] },
+        prices: [{label:'Mali', price:420},{label:'Veliki', price:490}] },
       { name: 'DR Sendvič',       desc: 'Kačkavalj, mortadela, mocarela.',
-        prices: [{label:'Mali', price:360},{label:'Veliki', price:440}] },
+        prices: [{label:'Mali', price:390},{label:'Veliki', price:480}] },
     ],
     'tost-sendvici': [
-      { name: 'Šunka',    desc: 'Šunka, kačkavalj, pavlaka, pomfrit.',    price: 350 },
-      { name: 'Pečenica', desc: 'Pečenica, kačkavalj, pavlaka, pomfrit.', price: 400 },
-      { name: 'Kulen',    desc: 'Kulen, kačkavalj, pavlaka, pomfrit.',    price: 400 },
+      { name: 'Šunka / pileća prsa',    desc: 'Šunka / pileća prsa, kačkavalj, pavlaka, pomfrit.',    price: 380 },
+      { name: 'Pečenica', desc: 'Pečenica, kačkavalj, pavlaka, pomfrit.', price: 440 },
+      { name: 'Kulen',    desc: 'Kulen, kačkavalj, pavlaka, pomfrit.',    price: 440 },
     ],
     'slane-palacinke': [
-      { name: 'Šunka',    desc: 'Šunka, kačkavalj, pavlaka.',    price: 380 },
-      { name: 'Pečenica', desc: 'Pečenica, kačkavalj, pavlaka.', price: 420 },
-      { name: 'Kulen',    desc: 'Kulen, kačkavalj, pavlaka.',    price: 420 },
-      { name: 'Pršuta',   desc: 'Pršuta, kačkavalj, pavlaka.',   price: 450 },
+      { name: 'Šunka / pileća prsa',    desc: 'Šunka / pileća prsa, kačkavalj, pavlaka.',    price: 420 },
+      { name: 'Pečenica', desc: 'Pečenica, kačkavalj, pavlaka.', price: 450 },
+      { name: 'Kulen',    desc: 'Kulen, kačkavalj, pavlaka.',    price: 450 },
+      { name: 'Pršuta',   desc: 'Pršuta, kačkavalj, pavlaka.',   price: 490 },
     ],
     'dodaci-slano': [
-      { name: 'Goveđa salata',      desc: '', price:  80 },
-      { name: 'Pileća salata',      desc: '', price:  80 },
-      { name: 'Pečurke u pavlaci',  desc: '', price:  60 },
-      { name: 'Kačkavalj',          desc: '', price: 100 },
-      { name: 'Šunka',              desc: '', price:  80 },
-      { name: 'Pečenica',           desc: '', price: 100 },
-      { name: 'Kulen',              desc: '', price: 100 },
-      { name: 'Pančeta',            desc: '', price: 120 },
-      { name: 'Pršuta',             desc: '', price: 140 },
+      { name: 'Goveđa salata',      desc: '', price:  120 },
+      { name: 'Pileća salata',      desc: '', price:  100 },
+      { name: 'Pečurke u pavlaci',  desc: '', price:  90 },
+      { name: 'Kačkavalj',          desc: '', price: 120 },
+      { name: 'Šunka / pileća prsa',              desc: '', price:  90 },
+      { name: 'Pečenica',           desc: '', price: 110 },
+      { name: 'Kulen',              desc: '', price: 110 },
+      { name: 'Pančeta',            desc: '', price: 130 },
+      { name: 'Pršuta',             desc: '', price: 160 },
       { name: 'Masline',            desc: '', price:  80 },
+      { name: 'Parmezan', desc: '', price: 110 },
+      { name: 'Pečurke', desc: '', price: 80 },
+      { name: 'Rukola', desc: '', price: 90 },
+      { name: 'Čeri paradajz', desc: '', price: 80 },
+      { name: 'Jaje', desc: '', price: 60 },
+      { name: 'Lepinja', desc: '', price: 50 },
     ],
     'slatke-palacinke': [
       { name: 'Prazna',                          desc: '', price: 150 },
-      { name: 'Eurokrem',                        desc: '', price: 290 },
-      { name: 'Eurokrem + Plazma',               desc: '', price: 320 },
-      { name: 'Eurokrem + Plazma + mleko',       desc: '', price: 340 },
-      { name: 'Eurokrem + Plazma + višnja',      desc: '', price: 360 },
-      { name: 'Eurokrem + Plazma + malina',      desc: '', price: 360 },
-      { name: 'Eurokrem + Plazma + banana',      desc: '', price: 360 },
-      { name: 'Džem',                            desc: '', price: 250 },
-      { name: 'Kinder',                          desc: '', price: 420 },
-      { name: 'Milka',                           desc: '', price: 420 },
-      { name: 'Nutella',                         desc: '', price: 320 },
-      { name: 'Nutella + Plazma',                desc: '', price: 350 },
-      { name: 'Nutella + Plazma + mleko',        desc: '', price: 370 },
-      { name: 'Nutella + Plazma + višnja',       desc: '', price: 390 },
-      { name: 'Nutella + Plazma + malina',       desc: '', price: 390 },
-      { name: 'Nutella + Plazma + banana',       desc: '', price: 390 },
+      { name: 'Eurokrem',                        desc: '', price: 320 },
+      { name: 'Eurokrem + Plazma',               desc: '', price: 360 },
+      { name: 'Eurokrem + Plazma + mleko',       desc: '', price: 380 },
+      { name: 'Eurokrem + Plazma + višnja',      desc: '', price: 400 },
+      { name: 'Eurokrem + Plazma + malina',      desc: '', price: 400 },
+      { name: 'Eurokrem + Plazma + banana',      desc: '', price: 390 },
+      { name: 'Džem',                            desc: '', price: 280 },
+      { name: 'Kinder',                          desc: '', price: 460 },
+      { name: 'Milka',                           desc: '', price: 460 },
+      { name: 'Nutella',                         desc: '', price: 360 },
+      { name: 'Nutella + Plazma',                desc: '', price: 390 },
+      { name: 'Nutella + Plazma + mleko',        desc: '', price: 400 },
+      { name: 'Nutella + Plazma + višnja',       desc: '', price: 430 },
+      { name: 'Nutella + Plazma + malina',       desc: '', price: 430 },
+      { name: 'Nutella + Plazma + banana',       desc: '', price: 410 },
     ],
     'dodaci-slatko': [
-      { name: 'Lešnik',   desc: '', price: 70 },
-      { name: 'Badem',    desc: '', price: 70 },
-      { name: 'Orah',     desc: '', price: 60 },
-      { name: 'Kikiriki', desc: '', price: 50 },
-      { name: 'Kokos',    desc: '', price: 50 },
-      { name: 'Plazma',   desc: '', price: 50 },
-      { name: 'Banana',   desc: '', price: 50 },
-      { name: 'Višnja',   desc: '', price: 50 },
-      { name: 'Malina',   desc: '', price: 50 },
+      { name: 'Lešnik',   desc: '', price: 90 },
+      { name: 'Badem',    desc: '', price: 80 },
+      { name: 'Orah',     desc: '', price: 100 },
+      { name: 'Kikiriki', desc: '', price: 60 },
+      { name: 'Kokos',    desc: '', price: 60 },
+      { name: 'Plazma',   desc: '', price: 90 },
+      { name: 'Banana',   desc: '', price: 70 },
+      { name: 'Višnja',   desc: '', price: 90 },
+      { name: 'Malina',   desc: '', price: 100 },
+      { name: 'Eurokrem', desc: '', price: 100 },
+      { name: 'Nutella', desc: '', price: 120 },
+      { name: 'Vanila', desc: '', price: 60 },
+      { name: 'Toping čokolada (crna/bela)', desc: '', price: 0 },
+      { name: 'Toping karamela', desc: '', price: 0 },
+      { name: 'Toping jagoda', desc: '', price: 0 },
     ],
     'pomfrit': [
-      { name: '100 g', desc: '', price: 150 },
-      { name: '200 g', desc: '', price: 250 },
+      { name: '100 g', desc: '', price: 170 },
+      { name: '200 g', desc: '', price: 300 },
     ],
     'sokovi': [
       { name: 'PEPSI', desc: 'limenka 0,33 l', price: 150 },
-      { name: 'PEPSI MAX', desc: 'limenka 0,33 l', price: 150 },
+      { name: '7UP', desc: 'limenka 0,33 l', price: 150 },
       { name: 'LIPTON', desc: 'flašica 0,5 l', price: 150 },
       { name: 'GUARANA', desc: 'limenka 0,33 l', price: 150 },
       { name: 'MIRINDA', desc: 'limenka 0,33 l', price: 150 },
       { name: 'REMIX KNJAZ', desc: 'limenka 0,33 l', price: 150 },
       { name: 'IVI', desc: 'limenka 0,33 l', price: 150 },
-      { name: 'KNJAZ LIMUN', desc: 'flašica 0,5 l', price: 130 },
-      { name: 'KNJAZ KISELA', desc: 'flašica 0,5 l', price: 130 },
+      { name: 'KNJAZ MILOŠ LIMUN', desc: 'flašica 0,5 l', price: 150 },
+      { name: 'KNJAZ MILOŠ', desc: 'flašica 0,5 l', price: 130 },
       { name: 'AQUA VIVA', desc: 'flašica 0,5 l', price: 130 },
     ],
   };
@@ -670,13 +696,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     { id: 'slatke-palacinke', img: 'slatke-palacinke.png', title: 'Slatke palačinke', line: 'Terapija za dušu.', accent: 'blood' },
     { id: 'dodaci-slatko', img: 'dodaci-slatko.png', title: 'Dodaci za slatko', line: 'Još bolji zalogaj.', accent: 'neon'  },
     { id: 'pomfrit', img: 'pomfrit.png', title: 'Pomfrit', line: 'Hrskav dodatak.', accent: 'neon'  },
-    { id: 'sokovi', img: 'sokovi.png', title: 'Pića', line: 'Svi sokovi 150 din. Sve vode 130 din.', accent: 'blood' },
+    { id: 'sokovi', img: 'sokovi.png', title: 'Pića', line: 'Aqua Viva i Knjaz Miloš 130 din. Ostala pića 150 din.', accent: 'blood' },
   ];
 
   function getMinimumPrice(categoryId) {
     const values = (PRODUCTS[categoryId] || []).flatMap(item =>
       Array.isArray(item.prices) ? item.prices.map(option => option.price) : [item.price]
-    ).filter(Number.isFinite);
+    ).filter(value => Number.isFinite(value) && value > 0);
     return values.length ? Math.min(...values) : null;
   }
 
@@ -711,7 +737,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const modalClose  = document.getElementById('category-modal-close');
   const modalBackdrop = document.getElementById('category-modal-backdrop');
 
-  function formatPrice(n) { return `${n} RSD`; }
+  function formatPrice(n) { return n === 0 ? 'Gratis' : `${n} RSD`; }
 
   function renderPriceBlock(p) {
     if (Array.isArray(p.prices)) {
